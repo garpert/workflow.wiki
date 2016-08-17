@@ -1,6 +1,6 @@
 Welcome to the workflow wiki!
 
-CEN 3031 - Intro to Software Engineering Fall 2015
+# CEN 3031 - Intro to Software Engineering Fall 2015
 
 * This semester you will be working in groups of 5-6 on a collaborative project using the Mean.JS 
 software stack. 
