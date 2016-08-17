@@ -128,17 +128,19 @@ You will be demonstrating your knowledge of GitHub workflow and Scrum fundamenta
 
 Have fun! :sunglasses: :+1:
 
-Welcome to the workflow wiki!
+#####Welcome to the workflow wiki!
+
 CEN 3031 - Intro to Software Engineering
 Fall 2015
-This semester you will be working in groups of 5-6 on a collaborative project using the Mean.JS
-software stack. To give your group a jump start, we want to break down the workflow that all of
-you will be expected to follow. While not everyone in the group will have a title, in a proper
-Scrum setup, no one single group member is more valuable than another. This document will
-help get your team on track. We’ll explain the basics of Scrum and Team dynamics, the basic
-workflow using Github, and a list of steps to getting set up.
-Scrum Fundamentals:
-Scrum Board & User Stories​
+
+>This semester you will be working in groups of 5-6 on a collaborative project using the Mean.JS
+>software stack. To give your group a jump start, we want to break down the workflow that all of
+>you will be expected to follow. While not everyone in the group will have a title, in a proper
+>Scrum setup, no one single group member is more valuable than another. This document will
+>help get your team on track. We’ll explain the basics of Scrum and Team dynamics, the basic
+>workflow using Github, and a list of steps to getting set up.
+>Scrum Fundamentals:
+>Scrum Board & User Stories​
 : ​
 A scrum board is a way of organizing user stories with their associated
 tasks, backlogged tasks, in-review code, and completed tasks.
